@@ -1,0 +1,6 @@
+{
+  "_comment": "Copy this file to cleaner_flags.json to use it. List cleaners who often forget to tap start or finish in the Turno app. A missed start from a listed cleaner is still alerted, and the alert carries your note so an app habit is not mistaken for a dirty unit. The key is the cleaner's name exactly as Turno shows it.",
+  "flags": {
+    "Sample Cleaning Co": "often forgets the app. Text them before assuming the worst."
+  }
+}

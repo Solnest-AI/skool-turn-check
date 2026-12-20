@@ -1,0 +1,6 @@
+{
+  "_comment": "Copy this file to turno_exempt.json to use it. List the Hospitable properties you clean OUTSIDE Turno. They still show in the daily check-in and check-out list, and every cleaning check skips them. The key is the Hospitable property id (run check.py to see your ids). The value is a note for you.",
+  "exempt": {
+    "00000000-0000-4000-8000-000000000000": "Sample Cabin: my own cleaner, not in Turno"
+  }
+}

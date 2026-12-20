@@ -1,0 +1,307 @@
+{
+  "_note": "Made-up sample portfolio (fake names, ids and coordinates) shaped like one real day of Hospitable + Turno data.",
+  "hospitable_properties": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "name": "Maple Loft",
+      "latitude": 45.1,
+      "longitude": -75.2,
+      "address": "1 Sample Street, Sampleville",
+      "listed": true,
+      "checkin_time": "16:00",
+      "checkout_time": "10:00"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "name": "The Harbor Nest",
+      "latitude": 45.11,
+      "longitude": -75.22,
+      "address": "2 Sample Street, Sampleville",
+      "listed": true,
+      "checkin_time": "16:00",
+      "checkout_time": "10:00"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "name": "The Café Cabin",
+      "latitude": 44.5,
+      "longitude": -76.1,
+      "address": "3 Sample Street, Sampleville",
+      "listed": true,
+      "checkin_time": "16:00",
+      "checkout_time": "10:00"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "name": "The Pine Chalet",
+      "latitude": 44.51,
+      "longitude": -76.09,
+      "address": "4 Sample Street, Sampleville",
+      "listed": true,
+      "checkin_time": "16:00",
+      "checkout_time": "10:00"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "name": "Garden Suite Retreat",
+      "latitude": 45.095,
+      "longitude": -75.205,
+      "address": "5 Sample Street, Sampleville",
+      "listed": false,
+      "checkin_time": "15:00",
+      "checkout_time": "11:00"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000006",
+      "name": "Old Mill House",
+      "latitude": 40.2,
+      "longitude": -100.3,
+      "address": "6 Sample Street, Sampleville",
+      "listed": true,
+      "checkin_time": "16:00",
+      "checkout_time": "10:00"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000007",
+      "name": "Lakeview Palms",
+      "latitude": 44.9,
+      "longitude": -76.5,
+      "address": "7 Sample Street, Sampleville",
+      "listed": true,
+      "checkin_time": "16:00",
+      "checkout_time": "10:00"
+    }
+  ],
+  "turno_properties": [
+    {
+      "id": "100005",
+      "name": "Garden Suite Retreat",
+      "latitude": 45.0949698,
+      "longitude": -75.2050918,
+      "address": "Sample Street 1, Sampleville",
+      "listed": true,
+      "checkin_time": "",
+      "checkout_time": ""
+    },
+    {
+      "id": "100007",
+      "name": "Lakeview Palms",
+      "latitude": 44.9,
+      "longitude": -76.5,
+      "address": "Sample Street 2, Sampleville",
+      "listed": true,
+      "checkin_time": "",
+      "checkout_time": ""
+    },
+    {
+      "id": "100001",
+      "name": "Maple Loft",
+      "latitude": 45.1,
+      "longitude": -75.2,
+      "address": "Sample Street 3, Sampleville",
+      "listed": true,
+      "checkin_time": "",
+      "checkout_time": ""
+    },
+    {
+      "id": "100004",
+      "name": "Pine Chalet",
+      "latitude": 44.51,
+      "longitude": -76.09,
+      "address": "Sample Street 4, Sampleville",
+      "listed": true,
+      "checkin_time": "",
+      "checkout_time": ""
+    },
+    {
+      "id": "100003",
+      "name": "The Cafe Cabin",
+      "latitude": 44.49999999999999,
+      "longitude": -76.1,
+      "address": "Sample Street 5, Sampleville",
+      "listed": true,
+      "checkin_time": "",
+      "checkout_time": ""
+    },
+    {
+      "id": "100002",
+      "name": "The Harbor Nest",
+      "latitude": 45.11,
+      "longitude": -75.22,
+      "address": "Sample Street 6, Sampleville",
+      "listed": true,
+      "checkin_time": "",
+      "checkout_time": ""
+    }
+  ],
+  "reservations": [
+    {
+      "id": "11111111-1111-4111-8111-000000000001",
+      "property_id": "00000000-0000-4000-8000-000000000001",
+      "property_name": "Maple Loft",
+      "code": "HMSAMPLE01",
+      "platform": "airbnb",
+      "guest_name": "HMSAMPLE01",
+      "check_in": "2026-07-26",
+      "check_out": "2026-08-31",
+      "status": "cancelled",
+      "guests": 1
+    },
+    {
+      "id": "11111111-1111-4111-8111-000000000002",
+      "property_id": "00000000-0000-4000-8000-000000000001",
+      "property_name": "Maple Loft",
+      "code": "HA-SAMPL2",
+      "platform": "homeaway",
+      "guest_name": "Dana Whitfield",
+      "check_in": "2026-08-10",
+      "check_out": "2026-08-14",
+      "status": "accepted",
+      "guests": 3
+    },
+    {
+      "id": "11111111-1111-4111-8111-000000000003",
+      "property_id": "00000000-0000-4000-8000-000000000003",
+      "property_name": "The Café Cabin",
+      "code": "HMSAMPLE03",
+      "platform": "airbnb",
+      "guest_name": "Olivia Sample",
+      "check_in": "2026-08-09",
+      "check_out": "2026-08-13",
+      "status": "accepted",
+      "guests": 4
+    },
+    {
+      "id": "11111111-1111-4111-8111-000000000004",
+      "property_id": "00000000-0000-4000-8000-000000000003",
+      "property_name": "The Café Cabin",
+      "code": "HMSAMPLE04",
+      "platform": "airbnb",
+      "guest_name": "Theo Park",
+      "check_in": "2026-08-14",
+      "check_out": "2026-08-15",
+      "status": "accepted",
+      "guests": 6
+    },
+    {
+      "id": "11111111-1111-4111-8111-000000000005",
+      "property_id": "00000000-0000-4000-8000-000000000004",
+      "property_name": "The Pine Chalet",
+      "code": "HMSAMPLE05",
+      "platform": "airbnb",
+      "guest_name": "HMSAMPLE05",
+      "check_in": "2026-08-14",
+      "check_out": "2026-08-16",
+      "status": "cancelled",
+      "guests": 10
+    },
+    {
+      "id": "11111111-1111-4111-8111-000000000006",
+      "property_id": "00000000-0000-4000-8000-000000000004",
+      "property_name": "The Pine Chalet",
+      "code": "SAMPL6",
+      "platform": "manual",
+      "guest_name": "Carla West",
+      "check_in": "2026-08-13",
+      "check_out": "2026-08-16",
+      "status": "accepted",
+      "guests": 2
+    },
+    {
+      "id": "11111111-1111-4111-8111-000000000007",
+      "property_id": "00000000-0000-4000-8000-000000000005",
+      "property_name": "Garden Suite Retreat",
+      "code": "SAMPL7",
+      "platform": "manual",
+      "guest_name": "SAMPL7",
+      "check_in": "2026-06-20",
+      "check_out": "2026-08-31",
+      "status": "accepted",
+      "guests": 2
+    },
+    {
+      "id": "11111111-1111-4111-8111-000000000008",
+      "property_id": "00000000-0000-4000-8000-000000000006",
+      "property_name": "Old Mill House",
+      "code": "HMSAMPLE08",
+      "platform": "airbnb",
+      "guest_name": "HMSAMPLE08",
+      "check_in": "2026-08-13",
+      "check_out": "2026-08-18",
+      "status": "accepted",
+      "guests": 4
+    },
+    {
+      "id": "11111111-1111-4111-8111-000000000009",
+      "property_id": "00000000-0000-4000-8000-000000000007",
+      "property_name": "Lakeview Palms",
+      "code": "HMSAMPLE09",
+      "platform": "airbnb",
+      "guest_name": "HMSAMPLE09",
+      "check_in": "2026-08-11",
+      "check_out": "2026-08-18",
+      "status": "accepted",
+      "guests": 2
+    }
+  ],
+  "turns": [
+    {
+      "project_id": 9000001,
+      "turno_property_id": "100003",
+      "property_name": "The Cafe Cabin",
+      "scheduled": "2026-08-13",
+      "cleaner_name": "Alex Rivera",
+      "started_at": null,
+      "completed_at": null,
+      "completed": false,
+      "published": true,
+      "summary": "HMSAMPLE03 - Olivia",
+      "reservation_id": "11111111-1111-4111-8111-000000000003"
+    },
+    {
+      "project_id": 9000002,
+      "turno_property_id": "100001",
+      "property_name": "Maple Loft",
+      "scheduled": "2026-08-14",
+      "cleaner_name": "Sam’s Cleaning Services",
+      "started_at": null,
+      "completed_at": null,
+      "completed": false,
+      "published": true,
+      "summary": "HA-SAMPL2 - Dana",
+      "reservation_id": "11111111-1111-4111-8111-000000000002"
+    },
+    {
+      "project_id": 9000003,
+      "turno_property_id": "100003",
+      "property_name": "The Cafe Cabin",
+      "scheduled": "2026-08-15",
+      "cleaner_name": "Alex Rivera",
+      "started_at": null,
+      "completed_at": null,
+      "completed": false,
+      "published": true,
+      "summary": "HMSAMPLE04 - Theo",
+      "reservation_id": "11111111-1111-4111-8111-000000000004"
+    },
+    {
+      "project_id": 9000004,
+      "turno_property_id": "100004",
+      "property_name": "Pine Chalet",
+      "scheduled": "2026-08-16",
+      "cleaner_name": "Jordan Lee",
+      "started_at": null,
+      "completed_at": null,
+      "completed": false,
+      "published": true,
+      "summary": "HOST-SAMPL6 - Carla",
+      "reservation_id": "11111111-1111-4111-8111-000000000006"
+    }
+  ],
+  "booking_links": {
+    "11111111-1111-4111-8111-000000000002": 9000002,
+    "11111111-1111-4111-8111-000000000003": 9000001,
+    "11111111-1111-4111-8111-000000000004": 9000003,
+    "11111111-1111-4111-8111-000000000006": 9000004
+  }
+}

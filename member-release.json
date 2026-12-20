@@ -1,0 +1,137 @@
+{
+ "repo": "Solnest-AI/skool-turn-check",
+ "slug": "turn-check",
+ "version": "1.0.0",
+ "files": [
+  {
+   "path": ".env.example",
+   "digest": "e088b1c0d40128378f28fffc73e8e16d38c5b01fb0f55c9a269634ba87371536"
+  },
+  {
+   "path": ".gitignore",
+   "digest": "06c625fd77fd05622c28f841722dab3f94c09cd261de3e296b9aa5e41b81859f"
+  },
+  {
+   "path": "CHANGELOG.md",
+   "digest": "46b5c7b2d7db34618be084d46694c8af3cac358069cd58f042a0c0c4de60561d"
+  },
+  {
+   "path": "CLAUDE.md",
+   "digest": "a3e2fafc0fb50d2370a8212d283b6d69c9906d0cf187f35caabf6c91cded34f2"
+  },
+  {
+   "path": "LICENSE",
+   "digest": "eb53363404508d2d30e248d979cca07b9d9543943d3d6fcf625eba6ebd7dce75"
+  },
+  {
+   "path": "README.md",
+   "digest": "2549f0c40cc831f8494cf99d5346a0a62671a9b293096c8231ecae762c4336e4"
+  },
+  {
+   "path": "START HERE.md",
+   "digest": "4cd617e9829988be5568488b00299b8168d2ab2ee48ce482defcfb3b75b1d67f"
+  },
+  {
+   "path": "UPDATE.md",
+   "digest": "6706177319f8370c524a988f8992342b08def9af686facc45529f7c9a496ce13"
+  },
+  {
+   "path": "VERSION",
+   "digest": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+  },
+  {
+   "path": "check.py",
+   "digest": "a30262dd23cc514314fe8a2fd6787531d6d9e16a201fdc57b7a721f4f8d781c4"
+  },
+  {
+   "path": "classroom.py",
+   "digest": "3cca0b49fac157627a9526ad48ce4ca9c63554640ce3f757ffb2c98aabcb5a09"
+  },
+  {
+   "path": "cleaner_flags.example.json",
+   "digest": "6d925ebb4ce6515fd31963f3cbc894b5931f916976b6877258300a7a50bdf608"
+  },
+  {
+   "path": "config.py",
+   "digest": "d61b6c6d207b038f4d7963b528960cc86929846711d9e3d7be2a3823aed7b429"
+  },
+  {
+   "path": "deliver.py",
+   "digest": "c0d44107e52e2d3fd682ae169ab4de632896d7a81444f9c300f5d1dd243159a9"
+  },
+  {
+   "path": "handoff.py",
+   "digest": "04665dc20ca9220dc7597059f874d7080d4f431ae6a51a3f7daab5b8fbe35ed4"
+  },
+  {
+   "path": "practice.py",
+   "digest": "e0c028baf4aabbfe723570c37eaf04316dbc62364aa3a06ae15bd4e3447fb1f3"
+  },
+  {
+   "path": "report.py",
+   "digest": "7c9ea7b327c8cd140a37ec849e010f6adf3ca932f86f98d37510ecab912ab229"
+  },
+  {
+   "path": "requirements.lock",
+   "digest": "b12b9dc004376a0233ccaff7f1f6fbfc325305e27a828bfd18880a8c052946fe"
+  },
+  {
+   "path": "requirements.txt",
+   "digest": "744b3cf1a79f11e8e5189a5a883553510c202532875e09aeb31c515eb4af0f63"
+  },
+  {
+   "path": "rules.py",
+   "digest": "4ffc34eb9e34563778886cc22cbf050e851e15a811940b3340b0275f1b90b2b5"
+  },
+  {
+   "path": "run.py",
+   "digest": "5b28ebd8bc0d39bba4ac1a29ad59b45bc03edb6c7030d783365edfe75b5dc8a3"
+  },
+  {
+   "path": "scripts/schedule.py",
+   "digest": "15d29a7125615c59f4cf3b7729f61d2b41120130e25393ec26f4361588717c23"
+  },
+  {
+   "path": "scripts/solnest_autoupdate.py",
+   "digest": "687ad3374e4c6c78915cd3d7ea6d2f11434bb36f6b1bb63a61bd4e4293dbdec7"
+  },
+  {
+   "path": "setup_member.py",
+   "digest": "131049890748caf843bffe39998587acb089837b315982d25fd52f298b1e48eb"
+  },
+  {
+   "path": "sources.py",
+   "digest": "a5d2d428ca465fad7052c16cae59456b3c798931aa51d421ae7b7ca0f7328ddc"
+  },
+  {
+   "path": "tests/fixtures/sample_2026-08-13.json",
+   "digest": "5f89298ec976b3d5553d327c92e73b7e03867663677954e640845fc22eff0efa"
+  },
+  {
+   "path": "turno_exempt.example.json",
+   "digest": "f847f0ecf6a0483e0ed0ff92caeb7c12e30a8a9335342482ae6af723f8b58bed"
+  },
+  {
+   "path": "verify.py",
+   "digest": "edf6f368235bdd3e5236862489a4d0eb4d6cdda33bcb0f002b777d492037299f"
+  },
+  {
+   "path": "verify_rules.py",
+   "digest": "f5f6e2b55a6019a69035bfcd9219796338cc9d25a1f19fc9379812c7d0cc1a01"
+  }
+ ],
+ "backupFiles": [
+  {
+   "path": ".gitignore",
+   "digest": "cdbcae15105d6b781e620813c79c7e868740d4e9cc53ce6f5fcbbc12387adf4b"
+  },
+  {
+   "path": "CLAUDE.md",
+   "digest": "6f4f9da938560fb1f41477aed52ec922a825915044ef2ffcb86bf8d4246d206b"
+  },
+  {
+   "path": "START HERE.md",
+   "digest": "48a658cfb2dc28c4b82267e1f6edad8f3528c05156492b25e37141ab72965631"
+  }
+ ]
+}
